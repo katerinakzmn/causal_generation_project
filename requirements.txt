@@ -1,0 +1,29 @@
+# Core libraries
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+networkx
+matplotlib
+seaborn
+tabulate
+
+# Causal / structure learning
+causal-learn
+pgmpy
+lingam
+
+# Synthetic data
+sdv
+ctgan
+
+# Optimization
+optuna
+
+# Deep learning
+torch
+
+# Notebook support
+jupyter
+ipykernel

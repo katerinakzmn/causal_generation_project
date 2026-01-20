@@ -1,0 +1,15 @@
+dataset,n_samples,n_features,n_numeric,n_categorical,n_boolean,n_datetime,total_na,na_percent,n_cols_with_na,pc_ges_recommendation,lingam_recommendation,preprocessing_strategy
+alarm,5000,37,0,27,10,0,0,0.0,0,disc_gsq,skip,ПРОСТАЯ_ИМПУТАЦИЯ или УДАЛЕНИЕ
+asia,5000,8,0,8,0,0,0,0.0,0,disc_gsq,skip,ПРОСТАЯ_ИМПУТАЦИЯ или УДАЛЕНИЕ
+cancer,5000,5,0,2,3,0,0,0.0,0,disc_gsq,skip,ПРОСТАЯ_ИМПУТАЦИЯ или УДАЛЕНИЕ
+child,5000,20,0,20,0,0,2095,2.095,2,disc_gsq,skip,ПРОСТАЯ_ИМПУТАЦИЯ или УДАЛЕНИЕ
+earthquake,5000,5,0,0,5,0,0,0.0,0,disc_gsq,skip,ПРОСТАЯ_ИМПУТАЦИЯ или УДАЛЕНИЕ
+ecoli70,5000,46,46,0,0,0,0,0.0,0,numeric_fisherz,numeric_only,ПРОСТАЯ_ИМПУТАЦИЯ или УДАЛЕНИЕ
+hailfinder,5000,56,0,56,0,0,17799,6.3567857142857145,11,disc_gsq,skip,МНОЖЕСТВЕННАЯ_ИМПУТАЦИЯ (IterativeImputer)
+healthcare,5000,7,4,3,0,0,0,0.0,0,disc_all_gsq,numeric_only,ПРОСТАЯ_ИМПУТАЦИЯ или УДАЛЕНИЕ
+insurance,5000,27,0,20,7,0,7190,5.325925925925926,2,disc_gsq,skip,МНОЖЕСТВЕННАЯ_ИМПУТАЦИЯ (IterativeImputer)
+magic-niab,5000,44,44,0,0,0,0,0.0,0,numeric_fisherz,numeric_only,ПРОСТАЯ_ИМПУТАЦИЯ или УДАЛЕНИЕ
+mehra-complete,5000,24,20,4,0,0,0,0.0,0,disc_all_gsq,numeric_only,ПРОСТАЯ_ИМПУТАЦИЯ или УДАЛЕНИЕ
+mildew,5000,35,0,35,0,0,0,0.0,0,disc_gsq,skip,ПРОСТАЯ_ИМПУТАЦИЯ или УДАЛЕНИЕ
+survey,5000,6,0,6,0,0,0,0.0,0,disc_gsq,skip,ПРОСТАЯ_ИМПУТАЦИЯ или УДАЛЕНИЕ
+water,5000,32,4,28,0,0,0,0.0,0,disc_all_gsq,numeric_only,ПРОСТАЯ_ИМПУТАЦИЯ или УДАЛЕНИЕ
